@@ -20,14 +20,14 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#bf91f3&color_dots=#1a1b27,#2a3a66,#3d59a1,#70a5fd,#7dcfff
 
       # The public streak-stats service is often overloaded (HTTP 503).
       # Retry a few times, then fall back to the previously published card
       # so the snake still gets deployed.
       - name: Download streak card
         run: |
-          url="https://streak-stats.demolab.com?user=${{ github.repository_owner }}&border_radius=6.5&card_width=500&theme=nord"
+          url="https://streak-stats.demolab.com?user=${{ github.repository_owner }}&border_radius=6.5&card_width=500&theme=tokyonight"
           if curl -fsSL --retry 5 --retry-delay 15 --retry-all-errors --max-time 60 "$url" -o /tmp/streak.svg \
              && grep -q "<svg" /tmp/streak.svg; then
             echo "Streak card downloaded."
