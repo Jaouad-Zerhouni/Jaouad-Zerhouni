@@ -7,6 +7,7 @@
 
   <br/>
 
+  <a href="https://jaouad-zerhouni.github.io"><img src="https://img.shields.io/badge/Website-jaouad--zerhouni.github.io-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=73daca&labelColor=1a1b27" alt="Website"/></a>
   <a href="https://www.linkedin.com/in/jaouad-zerhouni-086670425/"><img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=70a5fd" alt="LinkedIn"/></a>
   <a href="https://www.scopus.com/authid/detail.uri?authorId=59962429900"><img src="https://img.shields.io/badge/Scopus-1a1b27?style=for-the-badge&logo=elsevier&logoColor=ff9e64" alt="Scopus"/></a>
   <a href="mailto:j.zerhouni@edu.umi.ac.ma"><img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=f7768e" alt="Email"/></a>
@@ -27,6 +28,7 @@ class JaouadZerhouni:
         self.hobby     = "Competitive programming, mostly in C++"
         self.location  = "Meknes, Morocco 🇲🇦"
         self.contact   = "j.zerhouni@edu.umi.ac.ma"
+        self.website   = "https://jaouad-zerhouni.github.io"
 
     def say_hi(self):
         print("Thanks for dropping by, hope you find something interesting!")
