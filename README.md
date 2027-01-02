@@ -23,7 +23,7 @@ I'm a PhD student at **ENSAM Meknès** working on **artificial intelligence appl
 - 🎓 **PhD** in Research & Development in Sciences & Engineering, ENSAM Meknès
 - 🔬 **Research:** AI for solar energy (forecasting, solar resource, CSP, solar thermal)
 - ⚙️ **Degree:** State Engineer in Mechanical Engineering (Energetics), 2025
-- 🧰 **Software:** co-developer of [Bibliominer](https://www.bibliominer.org/), a suite for bibliometric analysis
+- <img src="./assets/bibliominer.svg" width="18" height="18" align="center" alt="Bibliominer logo"/> **Software:** co-developer of [Bibliominer](https://www.bibliominer.org/), a suite for bibliometric analysis
 - 🏆 **Hobby:** competitive programming, mostly in C++
 - 📍 Meknes, Morocco 🇲🇦
 - 🌐 [jaouad-zerhouni.github.io](https://jaouad-zerhouni.github.io) · 📫 [j.zerhouni@edu.umi.ac.ma](mailto:j.zerhouni@edu.umi.ac.ma)
