@@ -18,21 +18,15 @@
 
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px"/> About me
 
-```python
-class JaouadZerhouni:
-    def __init__(self):
-        self.role      = "PhD Student @ ENSAM Meknès"
-        self.program   = "Research & Development in Sciences & Engineering"
-        self.research  = "Artificial Intelligence applied to Solar Energy ☀️"
-        self.degree    = "State Engineer, Mechanical Engineering (Energetics), 2025"
-        self.hobby     = "Competitive programming, mostly in C++"
-        self.location  = "Meknes, Morocco 🇲🇦"
-        self.contact   = "j.zerhouni@edu.umi.ac.ma"
-        self.website   = "https://jaouad-zerhouni.github.io"
+I'm a PhD student at **ENSAM Meknès** working on **artificial intelligence applied to solar energy** ☀️. Outside the lab, I enjoy solving algorithmic problems in C++.
 
-    def say_hi(self):
-        print("Thanks for dropping by, hope you find something interesting!")
-```
+- 🎓 **PhD** in Research & Development in Sciences & Engineering, ENSAM Meknès
+- 🔬 **Research:** AI for solar energy (forecasting, solar resource, CSP, solar thermal)
+- ⚙️ **Degree:** State Engineer in Mechanical Engineering (Energetics), 2025
+- 🧰 **Software:** co-developer of [Bibliominer](https://www.bibliominer.org/), a suite for bibliometric analysis
+- 🏆 **Hobby:** competitive programming, mostly in C++
+- 📍 Meknes, Morocco 🇲🇦
+- 🌐 [jaouad-zerhouni.github.io](https://jaouad-zerhouni.github.io) · 📫 [j.zerhouni@edu.umi.ac.ma](mailto:j.zerhouni@edu.umi.ac.ma)
 
 ## 🛠️ Tech stack
 
